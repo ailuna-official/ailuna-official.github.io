@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AiLuna | サウンドエンジニア</title>
+<meta name="description" content="AiLunaの公式ページです。MIXの料金・ご利用条件・制作例をまとめています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#16181d;--mute:#6a707a;--line:#e4e6ea;--accent:#2f55d4;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.9 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:40rem;margin:0 auto;padding:0 1.5rem}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding:1.5rem 0;font-size:.875rem}
+header nav a{text-decoration:none;color:var(--mute)}
+header nav a:hover{color:var(--ink)}
+.hero{padding:5rem 0 1rem}
+.hero h1{margin:0;font-size:clamp(2.4rem,10vw,4.2rem);line-height:1.15;font-weight:700;letter-spacing:.02em}
+.hero p{margin:1.5rem 0 0;max-width:30rem;color:var(--mute)}
+main>section{margin-top:6rem}
+h2{margin:0 0 1.5rem;padding-top:1.25rem;border-top:1px solid var(--line);font-size:1.25rem;font-weight:700}
+.lead{margin:0 0 2rem;color:var(--mute);font-size:.9375rem}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+ul.list li:first-child{padding-top:0}
+.name{font-weight:700}
+.desc{margin:.25rem 0 0;font-size:.875rem;line-height:1.7;color:var(--mute)}
+.price{font-weight:500;white-space:nowrap}
+.hero .role{margin:.75rem 0 0;color:var(--ink);font-weight:500;letter-spacing:.06em}
+#menu h3{margin:2.5rem 0 1rem;font-size:1rem;font-weight:700}
+.pay{margin:0}
+.terms{margin:0;padding-left:1.25rem;font-size:.9375rem;line-height:1.85}
+.terms li{margin-bottom:1rem}
+.opt{margin:2.5rem 0 .75rem;font-size:1rem;font-weight:700}
+.plain{margin:0}
+.terms ul{margin:0;padding-left:1.25rem;font-size:.9375rem}
+.terms li{margin-bottom:.75rem}
+.works li a{font-size:.875rem;color:var(--accent);white-space:nowrap}
+.btn{display:inline-block;padding:.875rem 2rem;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.btn:hover{background:var(--accent)}
+.sub{display:inline-block;margin-left:1.25rem;color:var(--mute)}
+.vendor{color:var(--mute);font-size:.875rem}
+.about p{margin:0 0 1rem;font-size:.9375rem}
+.about .opt:first-of-type{margin-top:0}
+.flow{list-style:none;counter-reset:s;margin:0;padding:0}
+.flow li{counter-increment:s;display:grid;grid-template-columns:1.5rem 1fr;gap:0 1rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+.flow li:first-child{padding-top:0}
+.flow li::before{content:counter(s);font-weight:700;color:var(--accent)}
+.works li.work{display:block}
+.embed{position:relative;aspect-ratio:16/9;background:var(--line);border-radius:6px;overflow:hidden}
+.embed a{display:block;position:absolute;inset:0}
+.embed img{display:block;width:100%;height:100%;object-fit:cover}
+.embed a::after{content:"";position:absolute;left:50%;top:50%;width:4rem;height:4rem;margin:-2rem 0 0 -2rem;border-radius:50%;background:rgba(22,24,29,.75) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/55% no-repeat}
+.embed a:hover::after{background-color:var(--accent)}
+.hero .links{display:flex;gap:1.25rem;margin-top:1rem;font-size:.9375rem}
+.hero .links a{color:var(--ink);text-underline-offset:.25em}
+footer{margin-top:7rem;padding:2rem 0 3rem;border-top:1px solid var(--line);font-size:.8125rem;color:var(--mute)}
+@media (max-width:30rem){.sub{display:block;margin:1rem 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <nav aria-label="ページ内メニュー">
+    <a href="#about">特長</a>
+    <a href="#menu">料金</a>
+    <a href="#flow">流れ</a>
+    <a href="#works">実績</a>
+    <a href="#terms">利用について</a>
+    <a href="#contact">お問い合わせ</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>AiLuna</h1>
+  <p>サウンドエンジニア</p>
+  <p class="links"><a href="https://x.com/ailunaofficial" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@AiLuna-q6b" target="_blank" rel="noopener">YouTube</a></p>
+</div>
+
+<main>
+
+<section id="about" class="about">
+  <h2>特長</h2>
+  <h3 class="opt">あなたの声に合ったMIX</h3>
+  <p>ボーカルのタイミング補正やピッチ補正はもちろん、サウンドデザインやブレス（息継ぎ）の質感にまで徹底的にこだわったMIXを行います。</p>
+  <p>「電話越しの声」や「ロボットボイス」などのエフェクト加工から、ボーカルチョップといった特殊な加工まで幅広く対応可能です。歌い手様の理想のイメージに合わせて、完璧にサウンドをデザインいたします。</p>
+  <h3 class="opt">歌い手様に寄り添った丁寧な対応</h3>
+  <p>DAWの使い方や録音機材の選び方、今後のステップアップの方法など、将来の活動まで視野に入れた丁寧なサポート・アドバイスをいたします。</p>
+  <p>「歌ってみた」に初めて挑戦する方でも、最初のヒアリングから投稿まで、1から全力でサポートいたしますので安心してお任せください。</p>
+  <h3 class="opt">主要な使用ソフト・バンドル</h3>
+  <ul class="list">
+    <li><span class="vendor">Ableton</span><span class="name">Live 12</span></li>
+    <li><span class="vendor">Celemony</span><span class="name">Melodyne Editor</span></li>
+    <li><span class="vendor">iZotope</span><span class="name">Everything Bundle</span></li>
+    <li><span class="vendor">Waves</span><span class="name">Mercury</span></li>
+  </ul>
+</section>
+
+<section id="menu">
+  <h2>料金・メニュー</h2>
+  <ul class="list">
+    <li>
+      <div><div class="name">基本料金</div><p class="desc">ピッチ・タイミング補正、空間処理、ノイズ除去を含みます。メインボーカルのみのMIXで、修正回数に制限はありません。</p></div>
+      <span class="price">10,000円</span>
+    </li>
+  </ul>
+  <h3 class="opt">追加オプション</h3>
+  <ul class="list">
+    <li><div class="name">ハモリ作成</div><span class="price">3,000円</span></li>
+    <li><div class="name">ハモリガイドの作成・MIX</div><span class="price">7,000円</span></li>
+    <li>
+      <div><div class="name">追加トラックのMIX</div><p class="desc">依頼者様で用意したハモリなどを追加でMIXします。</p></div>
+      <span class="price">4,000円</span>
+    </li>
+    <li>
+      <div><div class="name">コラボMIX</div><p class="desc">基本料金が1人あたり8,000円になります。</p></div>
+      <span class="price">8,000円/人</span>
+    </li>
+  </ul>
+  <h3 class="opt">納期の目安</h3>
+  <p class="plain">楽曲決定からハモリガイドなどの事前データ納品まで：約1週間<br>歌唱データ受け取りから完成データ納品まで：約1〜2週間</p>
+  <h3 class="opt">お支払い方法</h3>
+  <p class="plain">PayPay・PayPal・Stripe</p>
+</section>
+
+<section id="terms">
+  <h2>完成音源のご利用について</h2>
+  <ul class="terms">
+    <li>納品した完成音源は、歌ってみた動画への使用や、YouTube等の動画投稿サイト・各種SNSでの公開にご利用いただけます。また、各プラットフォームの規約および原曲の権利関係上問題がない場合、収益化していただいても差し支えございません。ただし、概要欄などに私の名前のクレジット記載をお願いしております。</li>
+    <li>当方が担当するMIX・音源制作部分について、別途商用利用料や収益化に伴う追加料金をいただくことはございません。</li>
+    <li>原曲の著作権や原盤権等に関する許諾・利用条件につきましては、楽曲ごとに異なりますので、そちらは依頼者様ご自身でご確認いただく形となります。歌ってみたの場合、原曲の権利者様の方針によって、収益化ができなかったり、収益が権利者様側に入ったりすることがあります。</li>
+    <li>YouTube以外での公開（サブスク配信、CD化など）をご予定の場合は、事前にご相談ください。</li>
+  </ul>
+</section>
+
+<section id="flow">
+  <h2>ご依頼の流れ</h2>
+  <ol class="flow">
+    <li><div><div class="name">ご相談・お見積もり</div><p class="desc">ご希望の楽曲やMIX内容の相談<br>ボーカル音源・オフボーカル音源の提出<br>音源を確認後、お見積もりを案内</p></div></li>
+    <li><div><div class="name">MIX作業</div></div></li>
+    <li><div><div class="name">ご確認・納品</div><p class="desc">完成音源の確認、必要に応じて修正<br>問題がなければ正式な納品</p></div></li>
+  </ol>
+  <p class="note">より詳しいご案内は、お取引が確定してからお送りします。</p>
+</section>
+
+<section id="works">
+  <h2>実績・制作例</h2>
+  <ul class="list works">
+    <li class="work">
+      <div class="embed"><a href="https://youtu.be/GR984S30sz8" target="_blank" rel="noopener" aria-label="「革命道中 cover」をYouTubeで見る"><img src="https://i.ytimg.com/vi/GR984S30sz8/hqdefault.jpg" alt="" loading="lazy"></a></div>
+      <div class="name" style="margin-top:.75rem">革命道中 cover</div>
+      <p class="desc">担当：Mix / Mastering</p>
+    </li>
+  </ul>
+</section>
+
+<section id="terms" class="terms">
+  <h2>ご利用について</h2>
+  <h3 class="opt" style="margin-top:0">完成音源の商用利用・収益化</h3>
+  <ul>
+    <li>納品した完成音源は、歌ってみた動画への使用や、YouTubeなどの動画投稿サイト・各種SNSでの公開にご利用いただけます。</li>
+    <li>各プラットフォームの規約および原曲の権利関係上問題がない場合、収益化していただいても差し支えありません。ただし、概要欄などに私の名前のクレジット記載をお願いしています。</li>
+    <li>私が担当するMIX・音源制作部分について、別途の商用利用料や、収益化に伴う追加料金をいただくことはありません。</li>
+    <li>原曲の著作権や原盤権などの許諾・利用条件は楽曲ごとに異なるため、依頼者様ご自身でご確認ください。歌ってみたの場合、原曲の権利者様の方針によって、収益化できなかったり、収益が権利者様側に入ったりすることがあります。</li>
+    <li>YouTube以外での公開（サブスク配信、CD化など）をご予定の場合は、事前にご相談ください。</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>お問い合わせ</h2>
+  <p class="lead">依頼の相談、お見積もり、納期の確認など、お気軽にご連絡ください。</p>
+  <a class="btn" href="mailto:ailuna.official1922@gmail.com">メールで相談する</a>
+  <a class="sub" href="https://x.com/ailunaofficial">Xで連絡する</a>
+</section>
+
+</main>
+
+<footer>© 2026 AiLuna</footer>
+
+</div>
+
+</body>
+</html>
